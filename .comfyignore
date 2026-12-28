@@ -1,0 +1,5 @@
+# Left out of the Comfy Registry package: README screenshots and CI files.
+screenshots/
+.github/
+__pycache__/
+*.pyc

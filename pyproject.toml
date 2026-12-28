@@ -1,0 +1,17 @@
+[project]
+name = "h3-facetrack-manual"
+version = "1.0.0"
+description = "A hand-steered crop box add-on for ComfyUI-H3-FaceRefine: place crop keyframes manually, track forwards/backwards, calibrate with YOLO and edit shots on a timeline."
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = ["Operating System :: OS Independent"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/supermind-poster/ComfyUI-H3-FaceTrackManual"
+Documentation = "https://github.com/supermind-poster/ComfyUI-H3-FaceTrackManual/blob/main/README.md"
+"Bug Tracker" = "https://github.com/supermind-poster/ComfyUI-H3-FaceTrackManual/issues"
+
+[tool.comfy]
+PublisherId = "supermind"
+DisplayName = "H3 FaceTrack Manual"
