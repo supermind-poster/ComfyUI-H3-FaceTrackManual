@@ -1457,7 +1457,6 @@
             "format": "video/h264-mp4",
             "frame_rate": 24,
             "workflow": "output_00048.png",
-            "fullpath": "output\\video\\FaceRefined\\output_00048-audio.mp4",
             "metadata": {
               "kind": "video",
               "width": 1376,
@@ -1491,7 +1490,6 @@
             "format": "video/h264-mp4",
             "frame_rate": 24,
             "workflow": "output_00048.png",
-            "fullpath": "output\\video\\FaceRefined\\output_00048-audio.mp4",
             "metadata": {
               "kind": "video",
               "width": 1376,
